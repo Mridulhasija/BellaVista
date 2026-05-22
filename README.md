@@ -1,7 +1,10 @@
 # 🍝 Bella Vista – Italian Restaurant Landing Page
 
 Bella Vista is a modern and elegant Italian restaurant landing page designed to deliver a premium dining experience through an immersive and visually appealing frontend interface. The project focuses on responsive design, aesthetic UI styling, and smooth user interaction to represent a professional restaurant brand digitally.
+# 🌐 Live Preview
 
+🔗 **Live Demo:**  
+https://bellavisstaaa.netlify.app/
 ---
 
 # 🌟 Features
